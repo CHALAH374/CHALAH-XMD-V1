@@ -5,7 +5,7 @@ function convertToBool(text, fault = 'true') {
 }
 module.exports = {
 
-SESSION_ID: process.env.SESSION_ID === undefined ? 'SUPUN-MD=jR03HIIS#SNX--SbeQ14_KBKJu3YGTlIm629B9Ho2uBY4D6mHRpM' : process.env.SESSION_ID,
+SESSION_ID: process.env.SESSION_ID === undefined ? 'SUPUN-MD=5QRECbxS#9u20NlVZdzfihYp-_BdDQCH20dcBmhY0yx_s1Iz-N4Y' : process.env.SESSION_ID,
 PREFIX: process.env.PREFIX || '.' ,
 SUDO: process.env.SUDO === undefined ? '94718461889' : process.env.SUDO,
 MODE: process.env.MODE === undefined ?"privet" : process.env.MODE,
